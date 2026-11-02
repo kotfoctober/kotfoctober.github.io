@@ -26,7 +26,7 @@
             --light-border: #e5e7eb;
         }
         /* Ensure root background matches body to prevent white gutters */
-        html { background: #1a1a1a; }
+        html { background: #0f0f0f; }
         /* Light theme base */
         html.light { background: var(--light-bg); }
         html.light body { background: var(--light-bg); color: var(--light-text); }
@@ -34,7 +34,8 @@
         html.light [class*="bg-[#0f0f10]"],
         html.light [class*="bg-[#111111]"],
         html.light [class*="bg-[#121212]"],
-        html.light [class*="bg-[#1a1a1a]"] { background-color: var(--light-surface) !important; }
+        html.light [class*="bg-[#1a1a1a]"],
+        html.light [class*="bg-[#0f0f0f]"] { background-color: var(--light-surface) !important; }
         html.light [class*="border-[#222222]"],
         html.light [class*="border-[#242424]"] { border-color: var(--light-border) !important; }
         /* Cards: slightly muted surface in light */
@@ -52,7 +53,7 @@
         /* Polished touches */
         .hammer {transform: scaleX(-1); display: inline-block;}
         /* Hero background gradients */
-        .hero-section { background: linear-gradient(180deg, #000000 0%, #0b0b0c 45%, #111111 75%, #1a1a1a 100%); }
+        .hero-section { background: linear-gradient(180deg, #0f0f0f 0%, #0b0b0c 45%, #111111 75%, #0f0f0f 100%); }
         html.light .hero-section { background: linear-gradient(180deg, #ffffff 0%, #f8fafc 60%, #ffffff 100%); }
         .card { transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
         .card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
@@ -170,7 +171,7 @@
     </style>
 </head>
 <!--BODY-->
-<body class="min-h-screen bg-[#1a1a1a] text-gray-200">
+<body class="min-h-screen bg-[#0f0f0f] text-gray-200">
     <!-- Navbar or Header -->
     <header class="no-print sticky top-0 z-40 border-b border-[#242424] bg-[#111111]/90 backdrop-blur supports-[backdrop-filter]:bg-[#111111]/60">
         <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
@@ -232,7 +233,7 @@
                     <!-- Enhanced portrait: larger, halo, thicker ring, hover scale -->
                     <div id="portrait-trigger" class="relative w-44 h-44 sm:w-48 sm:h-48 md:w-56 md:h-56 transition-transform duration-300 hover:scale-105 cursor-pointer" role="button" tabindex="0" aria-label="View larger portrait">
                         <div class="absolute inset-0 rounded-full bg-indigo-500/10 blur-lg scale-125 z-0"></div>
-                        <img src="https://kotfoctober.github.io/images/welcome.png" alt="Erica D. Perkins" class="absolute inset-0 z-10 w-full h-full object-cover rounded-full ring-4 ring-indigo-500/40 ring-offset-2 ring-offset-[#0b0b0c] shadow-[0_20px_45px_rgba(0,0,0,0.55)] bg-[#0d0d0d]">
+                        <img src="https://kotfoctober.github.io/images/ContemplativeBlondeTwistsPortrait.png" alt="Erica D. Perkins" class="absolute inset-0 z-10 w-full h-full object-cover rounded-full ring-4 ring-indigo-500/40 ring-offset-2 ring-offset-[#0b0b0c] shadow-[0_20px_45px_rgba(0,0,0,0.55)] bg-[#0d0d0d]">
                     </div>
                 </div>
             </div>
