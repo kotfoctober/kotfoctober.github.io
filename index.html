@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Erica D. Perkins, LLC • Portfolio</title>
+<title>Erica D. Perkins • Portfolio</title>
 <meta name="description" content="Portfolio of Erica Dorothy Perkins — Computer Science student and Software Engineer">
 <link rel="icon" href="https://ericadperkins.com/public/assets/images/E.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,7 +57,10 @@ h1 span:nth-child(2) i{animation-delay:.12s}
 .proj .act{text-align:right;font:14px var(--mono)}
 .proj .act a{display:inline-block;border:1px solid var(--ink);border-radius:999px;padding:8px 20px;text-decoration:none;transition:background .2s,color .2s}
 .proj .act a:hover{background:var(--g);border-color:var(--g);color:#fff}
-.proj .act small{display:block;color:var(--mute);margin-top:6px}
+.xr{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:baseline;padding:28px 0;border-top:1px solid var(--line)}
+.xr:last-child{border-bottom:1px solid var(--line)}
+.xr h3{margin:0;font-size:clamp(1.8rem,4vw,3rem);letter-spacing:-.03em;font-weight:800;line-height:1.05}
+.xr p{margin:8px 0 0;color:var(--mute);max-width:56ch}
 .count{font-size:clamp(5rem,22vw,16rem);font-weight:800;letter-spacing:-.06em;line-height:.85;margin:0;color:var(--g)}
 .wall{list-style:none;margin:36px 0 0;padding:0;font-size:clamp(1.2rem,3.2vw,2.4rem);font-weight:600;letter-spacing:-.025em;line-height:1.25}
 .wall li{display:inline}
@@ -83,12 +87,12 @@ dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
 .db{padding:20px;font-size:15px}.db p{margin:0 0 14px}
 pre{margin:0;background:var(--card);padding:16px;border-radius:10px;overflow:auto;font:13px/1.55 var(--mono);tab-size:4}
 #cf{width:100%;height:70vh;border:0;background:#fff}
-@media(max-width:760px){.hero .w{grid-template-columns:1fr}#portrait{order:-1;width:130px;height:160px}.about{grid-template-columns:1fr}.proj{grid-template-columns:90px 1fr}.proj img{width:90px}.proj .act{grid-column:1/-1;text-align:left}}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}#portrait{order:-1;width:130px;height:160px}.about{grid-template-columns:1fr}.xr{grid-template-columns:1fr;gap:6px}.proj{grid-template-columns:90px 1fr}.proj img{width:90px}.proj .act{grid-column:1/-1;text-align:left}}
 @media(prefers-reduced-motion:reduce){h1 i{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="w"><b>Erica D. Perkins, LLC</b><button id="theme" type="button" aria-label="Toggle theme">dark</button></div></nav>
+<nav><div class="w"><b>Erica D. Perkins</b><button id="theme" type="button" aria-label="Toggle theme">light</button></div></nav>
 
 <main>
 <header class="hero"><div class="w">
@@ -107,26 +111,34 @@ pre{margin:0;background:var(--card);padding:16px;border-radius:10px;overflow:aut
    <p>I'm a Computer Science student at Franklin University and a competitive programmer, a mathlete who likes problems with one clean answer and a hundred wrong ones. I'm pursuing two bachelor's degrees, in Computer Science and Information Technology, and I'm a member of the Association for Computing Machinery (ACM).</p>
    <p>I build, automate, and deploy, with a focus on EdTech. My first app, PHPcs, teaches PHP through byte-sized lessons and quizzes, and I have two iOS apps on the App Store. Every study session is broadcast on my <a href="https://www.youtube.com/@iobyio/streams" target="_blank" rel="noopener">YouTube channel</a>, so anyone can watch the work happen, not just the result.</p>
    <p>Early in college I volunteered with the H.R.C. and the N.A.A.C.P. and on political campaigns. That work taught me how to show up, share the load, and finish things with a team, and I bring that to every project.</p>
-   <div class="facts mono"><span>Competitive programmer</span><span>12 hours of study a day</span><span>Live on YouTube</span><span>ACM member</span></div>
+   <div class="facts mono"><span>Competitive programmer</span><span>12 hours of study a day</span><span>Live on YouTube</span><span>ACM member</span><span>DataFest 2024 Best Insight Award</span></div>
   </div>
+ </div>
+</div></section>
+
+<section class="sec" id="experience"><div class="w"><h2>Experience &amp; Recognition</h2>
+ <div class="xp">
+  <div class="xr"><span class="mono">2025 &middot; Internship</span><div><h3>Facebook</h3><p>AI Prompt Engineer</p></div></div>
+  <div class="xr"><span class="mono">2024 &middot; Internship</span><div><h3>Google</h3><p>AI Prompt Engineer</p></div></div>
+  <div class="xr"><span class="mono">2024 &middot; Award</span><div><h3>DataFest Best Insight Award</h3><p>Recognized for data analysis on a real-world dataset.</p></div></div>
  </div>
 </div></section>
 
 <section class="sec"><div class="w"><h2>Education</h2>
  <div class="edu">
-  <div style="--c:var(--g)"><b>Georgia Gwinnett College</b><span class="mono">B.S. Psychology [<strong>Incomplete</strong>]</span></div>
-  <div style="--c:var(--r)"><b>Capella University</b><span class="mono">A.S. Software Development [<strong>In Progress</strong>]</span></div>
   <div style="--c:var(--b)"><b>Franklin University</b><span class="mono">B.S. Computer Science [<strong>In Progress</strong>], <br/>B.S. Information Technology [<strong>In Progress</strong>]</span></div>
+  <div style="--c:var(--r)"><b>Capella University</b><span class="mono">A.S. Software Development [<strong>Incomplete</strong>]</span></div>
  </div>
+ <p class="mono" style="margin-top:22px">Earlier coursework: Psychology, Georgia Gwinnett College</p>
 </div></section>
 
 <section class="sec"><div class="w"><h2>Portfolio</h2>
  <article class="proj"><img src="https://kotfoctober.github.io/images/sm-1.png" alt="PHPcs app logo"><div><h3>PHP Code Support</h3><p>Master PHP on the go with byte-sized, interactive lessons.</p></div>
-  <div class="act"><a href="https://apps.apple.com/us/app/php-code-support/id6445886502" target="_blank" rel="noopener">App Store</a><small>$2.99</small></div></article>
+  <div class="act"><a href="https://apps.apple.com/us/app/php-code-support/id6445886502" target="_blank" rel="noopener">App Store &middot; $2.99</a></div></article>
  <article class="proj"><img src="https://kotfoctober.github.io/images/sm-2.png" alt="Assorted iOS app logos"><div><h3>Load on Start mac</h3><p>Quick reference guide for essential Git terminal commands.</p></div>
-  <div class="act"><a href="https://kotfoctober.github.io/los/index.html" target="_blank" rel="noopener">Download</a><small>Free</small></div></article>
+  <div class="act"><a href="https://kotfoctober.github.io/los/index.html" target="_blank" rel="noopener">Download &middot; Free</a></div></article>
  <article class="proj"><img src="https://kotfoctober.github.io/images/cplang.png" alt="C Programming Language Declassified"><div><h3>C Programming Notes</h3><p>Essential programming manual for CS students (Version 1.0).</p></div>
-  <div class="act"><a href="https://kotfoctober.github.io/cnotes/document.pdf" target="_blank" rel="noopener">Download</a><small>Free</small></div></article>
+  <div class="act"><a href="https://kotfoctober.github.io/cnotes/document.pdf" target="_blank" rel="noopener">Download &middot; Free</a></div></article>
 </div></section>
 
 <section class="sec"><div class="w"><h2>Certifications</h2>
@@ -147,7 +159,7 @@ pre{margin:0;background:var(--card);padding:16px;border-radius:10px;overflow:aut
 
 <section class="sec" id="contact"><div class="w">
  <a class="big" href="mailto:kingofthefalloctober@icloud.com">Let's connect.</a>
- <p style="max-width:48ch;color:var(--mute);margin:0">Actively looking for internship opportunities to grow my skills and earn money for college.</p>
+ <p style="max-width:48ch;color:var(--mute);margin:0">Open to software engineering and AI/ML roles.</p>
  <div class="langs mono"><span>English (native)</span><span>Hebrew</span><span>Spanish</span><span>ASL</span></div>
 </div></section>
 </main>
@@ -160,8 +172,8 @@ pre{margin:0;background:var(--card);padding:16px;border-radius:10px;overflow:aut
 
 <script>
 const $=s=>document.querySelector(s);
-/* Theme: follows the device, remembers the choice */
-(function(){const r=document.documentElement,b=$('#theme');let t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+/* Theme: dark by default, remembers the choice */
+(function(){const r=document.documentElement,b=$('#theme');let t='dark';
 try{t=localStorage.getItem('theme')||t}catch(_){}
 const set=v=>{t=v;r.dataset.theme=v;b.textContent=v==='dark'?'light':'dark';try{localStorage.setItem('theme',v)}catch(_){}};
 set(t);b.onclick=()=>set(t==='dark'?'light':'dark')})();
